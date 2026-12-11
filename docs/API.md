@@ -1,0 +1,6 @@
+- GET `/` — welcome/status
+- GET `/api/health` — health check
+- POST `/api/repositories/upload` — multipart upload field `file` (.zip)
+- GET `/api/repositories/{repository_id}` — analysis summary
+- GET `/api/repositories/{repository_id}/report` — JSON report
+- Swagger UI: `/docs`

@@ -1,0 +1,1 @@
+No labeled bug dataset is included. Current risk scores are heuristic. For a future ML module, document dataset origin and license, label definitions, feature mapping, class balance, train/test split, and evaluation metrics.
